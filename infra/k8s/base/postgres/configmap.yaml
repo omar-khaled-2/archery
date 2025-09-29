@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: postgres-config
+  namespace: archery
+data:
+  POSTGRES_DB: archery_db
+  POSTGRES_USER: sphinx
